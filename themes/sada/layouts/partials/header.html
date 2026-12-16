@@ -1,9 +1,18 @@
 <header class="flex flex-row justify-between items-center my-2">
   <i>{{ .Site.Params.name }}</i>
-  <i
-    class="toggle-theme cursor-pointer fas {{ if eq .Site.Params.theme `light` }}fa-moon{{ else }}fa-sun{{ end }} text-gray-600 hover:text-gray-800 dark:text-gray-500 dark:hover:text-gray-200"
-    onclick="toggleTheme(this)"
-  ></i>
+  <span class="print-hidden whitespace-nowrap">
+    <a
+      class="text-sm text-gray-600 hover:text-gray-800 dark:text-gray-500 dark:hover:text-gray-200"
+      href="{{ `cv.pdf` | relURL }}"
+      download="{{ .Site.Params.profile.name }} CV.pdf"
+      title="Download as PDF"
+      ><i class="fas fa-download"></i> PDF</a
+    >
+    <i
+      class="toggle-theme ml-4 cursor-pointer fas {{ if eq .Site.Params.theme `light` }}fa-moon{{ else }}fa-sun{{ end }} text-gray-600 hover:text-gray-800 dark:text-gray-500 dark:hover:text-gray-200"
+      onclick="toggleTheme(this)"
+    ></i>
+  </span>
 </header>
 
 <script>

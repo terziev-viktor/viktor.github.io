@@ -1,0 +1,31 @@
+/* Print layout. Also shapes cv.pdf, which build.sh prints from the page. */
+@page {
+  size: A4;
+  margin: 10mm;
+}
+
+html {
+  font-size: 13px;
+}
+
+body.bg-gray-100 {
+  background-color: #fff !important;
+}
+
+.print-hidden {
+  display: none !important;
+}
+
+/* End the sidebar card after its content instead of stretching it over every page. */
+main > section:first-child {
+  align-self: flex-start;
+}
+
+h2,
+h3 {
+  break-after: avoid;
+}
+
+p {
+  break-inside: avoid;
+}

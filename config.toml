@@ -15,7 +15,7 @@ disableKinds = ["taxonomy", "taxonomyTerm"]
     # Profile section
     [params.profile]
         name = "Viktor Terziev"
-        photo = "images/profile.png"
+        photo = "images/profile.jpg"
 
     # Section for links to social websites
     [params.social]
